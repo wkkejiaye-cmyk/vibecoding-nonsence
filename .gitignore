@@ -1,0 +1,10 @@
+build/
+downloads/
+sdk/
+*.part
+*.idsig
+
+keystore/
+*.jks
+*.keystore
+local.properties
