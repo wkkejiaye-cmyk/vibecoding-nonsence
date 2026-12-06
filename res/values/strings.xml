@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VPN 时光</string>
+    <string name="app_subtitle">自动记录每一次连接</string>
+    <string name="channel_name">VPN 记录</string>
+    <string name="channel_desc">显示 VPN 连接状态和本次记录时长</string>
+    <string name="notif_waiting">等待 VPN 连接</string>
+    <string name="notif_recording">VPN 已连接 · 正在计时</string>
+    <string name="notif_monitoring">VPN 时光正在后台记录</string>
+    <string name="notif_action_add">补录</string>
+    <string name="notif_action_open">打开</string>
+    <string name="settings">设置</string>
+    <string name="add_manual">＋  手动补录</string>
+    <string name="check_now">立即检测</string>
+    <string name="stats">统计</string>
+    <string name="last_7_days">最近 7 天</string>
+    <string name="history">会话记录</string>
+    <string name="export">导出</string>
+    <string name="privacy_footer">数据仅保存在本机 · 不联网 · 不上传</string>
+</resources>

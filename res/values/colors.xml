@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#0A0F1E</color>
+    <color name="bg_elevated">#0E1627</color>
+    <color name="surface">#121A2E</color>
+    <color name="surface_2">#16213A</color>
+    <color name="surface_3">#1B2942</color>
+    <color name="stroke">#1E2A44</color>
+    <color name="stroke_bright">#2A3A5C</color>
+
+    <color name="text">#F8FAFC</color>
+    <color name="text_soft">#CBD5E1</color>
+    <color name="text_muted">#8FA0BC</color>
+    <color name="text_dim">#64748B</color>
+
+    <color name="accent">#4ADE80</color>
+    <color name="accent_dark">#052E16</color>
+    <color name="accent_teal">#2DD4BF</color>
+    <color name="accent_blue">#60A5FA</color>
+    <color name="accent_amber">#FBBF24</color>
+    <color name="danger">#F87171</color>
+
+    <color name="ic_launcher_background">#0F2A3D</color>
+</resources>
